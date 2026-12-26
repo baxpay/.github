@@ -20,7 +20,7 @@ Each name opens its guide.
 | **[React Native](https://docs.baxpay.com/sdks/react-native/)** | `npm install @baxpay/baxpay_react_native_sdk` |
 | **[Flutter](https://docs.baxpay.com/sdks/flutter/)** | `flutter pub add baxpay_flutter_sdk` |
 | **[iOS](https://docs.baxpay.com/sdks/swift/)** | In Xcode, add [this repository](https://github.com/baxpay/baxpay_ios_sdk) |
-| **[Android](https://docs.baxpay.com/sdks/android/)** | `implementation("com.baxpay:baxpay_android_sdk:1.0.1")`, from `maven.baxpay.com` |
+| **[Android](https://docs.baxpay.com/sdks/android/)** | `com.baxpay:baxpay_android_sdk`, from `maven.baxpay.com` |
 
 ## For your server
 
